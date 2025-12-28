@@ -1,0 +1,35 @@
+.card-assignment-wrapper {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: white; 
+}
+
+
+.card {
+     border: 3px solid #333;
+     padding: 30px;
+     margin: 40px auto; 
+     max-width: 400px;  
+     background-color: #f0f8ff; 
+     text-align: center;
+     border-radius: 15px;
+     box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+}
+
+
+.card h2 {
+    color: #2c3e50;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.card .price {
+    font-size: 1.5rem;
+    color: #27ae60;
+    font-weight: bold;
+}
+
+.card .description {
+    font-style: italic;
+    color: #7f8c8d;
+}

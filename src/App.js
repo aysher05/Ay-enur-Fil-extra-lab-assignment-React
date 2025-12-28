@@ -1,23 +1,16 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import MyProfile from './components/MyProfile';
+import ProductCard from './components/ProductCard';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <MyProfile />
+   <div style={{ padding: '50px', backgroundColor: '#333', color: 'white', textAlign: 'center' }}>
+        <h2>---  2. ÖDEV (PRODUCT CARD) ---</h2>
+      </div>
+
+      <ProductCard />
     </div>
   );
 }
